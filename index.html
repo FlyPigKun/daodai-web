@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dream · 倒带</title>
+<link rel="icon" href="./assets/icon.png">
+  <script type="module" crossorigin src="./assets/index-DXiQvctm.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BDJCOOLa.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<!-- HUD -->
+<div id="hud" class="hidden">
+  <div id="crosshair"></div>
+  <div id="prompt" class="hidden"><span class="key">E</span><span class="txt"></span></div>
+  <div id="corner-hint" class="hidden"></div>
+  <div id="toast"></div>
+  <div id="subtitle"></div>
+  <div id="candles" class="hidden"></div>
+  <div id="notice"><span class="front"></span><b></b><span class="msg"></span></div>
+  <div id="inv-hint" class="hidden"><img src="./assets/raw/Dream/UI/Textures/T_Icon_Backpack.png"><img class="k" src="./assets/raw/Dream/UI/Textures/T_Key_TAB.png"></div>
+</div>
+
+<div id="inv" class="hidden">
+  <div class="inv-name"></div>
+  <div class="inv-info"></div>
+  <div class="inv-bar"></div>
+  <div class="inv-buttons"></div>
+</div>
+
+<div id="note-view" class="overlay hidden"><canvas id="note-canvas" width="900" height="900"></canvas><div class="foot">[Tab] 收起</div></div>
+<div id="inspect" class="overlay hidden"><div class="title"></div><div class="body"></div><div class="foot">[Q] 离开</div></div>
+<div id="dial" class="overlay hidden"><div class="title"></div><div class="wheels"></div><div class="foot"></div></div>
+
+<div id="video-layer" class="hidden"><video id="video" playsinline preload="auto"></video></div>
+<div id="hold-skip" class="hidden"><span class="key">空格</span><span>按住 跳过</span><div class="bar"><i></i></div></div>
+
+<div id="fade"></div>
+
+<div id="menu" class="screen">
+  <div id="dv-screen">
+    <div class="rec"><b></b>STBY</div>
+    <div class="tc" id="dv-tc">00:00:00</div>
+    <div class="bat">▮▮▮</div>
+    <ul id="menu-list"></ul>
+    <div id="menu-desc"></div>
+  </div>
+</div>
+
+<div id="pause" class="screen hidden">
+  <ul>
+    <li data-a="resume">继续</li>
+    <li data-a="settings">设置</li>
+    <li data-a="menu">返回主界面</li>
+  </ul>
+</div>
+
+<div id="settings" class="screen hidden">
+  <div class="panel">
+    <h2>设置</h2>
+    <label>鼠标灵敏度 <input type="range" id="sens" min="0.3" max="3" step="0.1" value="1"></label>
+    <label>镜头晃动 <input type="checkbox" id="bob"></label>
+    <label>平滑镜头 <input type="checkbox" id="smooth"></label>
+    <label>主音量 <input type="range" id="vol" min="0" max="1" step="0.05" value="0.9"></label>
+    <div class="foot">[Esc] 返回</div>
+  </div>
+</div>
+
+<div id="end-card" class="screen hidden">
+  <div class="t1">序章：团圆</div>
+  <div class="t2">感谢你的试玩</div>
+  <div class="btns hidden"><button data-a="menu">返回主界面</button><button data-a="feedback">反馈</button></div>
+  <div class="credit">钢琴采样 Salamander Grand Piano — Alexander Holm，CC BY 3.0</div>
+</div>
+
+<div id="loading" class="screen hidden"><div class="txt">载入中…</div><div class="bar"><i></i></div></div>
+
+</body>
+</html>

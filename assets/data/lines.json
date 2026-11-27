@@ -1,0 +1,344 @@
+{
+ "Start_NoLighter": {
+  "zh": "爸爸，打火机在桌上！快点蜡烛呀！",
+  "en": "Daddy, the lighter's on the table! Light the candles!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Start_NoLighter.wav",
+  "dur": 0
+ },
+ "Start_HasLighter": {
+  "zh": "爸爸，快点蜡烛呀！",
+  "en": "Daddy, light the candles!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Start_HasLighter.wav",
+  "dur": 0
+ },
+ "AfterPick": {
+  "zh": "爸爸，快点蜡烛呀！",
+  "en": "Daddy, light the candles!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Start_HasLighter.wav",
+  "dur": 0
+ },
+ "Lit_1": {
+  "zh": "一根！",
+  "en": "One!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Lit_1.wav",
+  "dur": 0
+ },
+ "Lit_3": {
+  "zh": "三根啦！",
+  "en": "Three!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Lit_3.wav",
+  "dur": 0
+ },
+ "Lit_5": {
+  "zh": "五根！快了快了！",
+  "en": "Five! Almost there!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Lit_5.wav",
+  "dur": 0
+ },
+ "Lit_7": {
+  "zh": "七根！我七岁啦！",
+  "en": "Seven! I'm seven!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Lit_7.wav",
+  "dur": 0
+ },
+ "Nag_Lighter_1": {
+  "zh": "爸爸，打火机在你右手边呀！",
+  "en": "Daddy, the lighter's on your right!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Nag_Lighter_1.wav",
+  "dur": 0
+ },
+ "Nag_Lighter_2": {
+  "zh": "爸爸……打火机呀，就在桌上。",
+  "en": "Daddy… the lighter. It's right on the table.",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Nag_Lighter_2.wav",
+  "dur": 0
+ },
+ "Nag_Unlit_1": {
+  "zh": "爸爸，快点蜡烛呀～",
+  "en": "Daddy, light the candles~",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Nag_Unlit_1.wav",
+  "dur": 0
+ },
+ "Nag_Unlit_2": {
+  "zh": "爸爸，你怎么还不点呀？",
+  "en": "Daddy, why haven't you lit them?",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Nag_Unlit_2.wav",
+  "dur": 0
+ },
+ "Nag_Lit_1": {
+  "zh": "爸爸，还有几根呀？",
+  "en": "Daddy, how many left?",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Nag_Lit_1.wav",
+  "dur": 0
+ },
+ "Nag_Lit_2": {
+  "zh": "爸爸……还有几根呀？",
+  "en": "Daddy… how many left?",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Nag_Lit_2.wav",
+  "dur": 0
+ },
+ "Nag_3": {
+  "zh": "爸爸，你怎么不点了……",
+  "en": "Daddy… why did you stop…",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Nag_3.wav",
+  "dur": 0
+ },
+ "Wish_Hint": {
+  "zh": "爸爸，快许愿呀！要闭上眼睛哦～",
+  "en": "Daddy, make a wish! Close your eyes~",
+  "file": null,
+  "dur": 0
+ },
+ "Wish_Early": {
+  "zh": "要闭久一点才灵哦！",
+  "en": "You have to keep them closed longer or it won't work!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Wish_Early.wav",
+  "dur": 0
+ },
+ "Blow": {
+  "zh": "爸爸，一起吹！",
+  "en": "Daddy, blow together!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Blow.wav",
+  "dur": 0
+ },
+ "Candle_Found": {
+  "zh": "找到一根！还差 {N} 根～",
+  "en": "Found one! {N} more to go~",
+  "file": null,
+  "dur": 0
+ },
+ "Candle_All": {
+  "zh": "蜡烛都找齐啦！爸爸，去厨房端蛋糕吧！",
+  "en": "All the candles are found! Daddy, go get the cake from the kitchen!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_All.wav",
+  "dur": 0
+ },
+ "Candle_Missing": {
+  "zh": "爸爸，蜡烛还没找齐呢！",
+  "en": "Daddy, you haven't found all the candles yet!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_Missing.wav",
+  "dur": 0
+ },
+ "Hint_Pick": {
+  "zh": "拿起",
+  "en": "Pick up",
+  "file": null,
+  "dur": 0
+ },
+ "Hint_Light": {
+  "zh": "点燃",
+  "en": "Light",
+  "file": null,
+  "dur": 0
+ },
+ "Hint_Wish": {
+  "zh": "按住  闭眼",
+  "en": "Hold  Close your eyes",
+  "file": null,
+  "dur": 0
+ },
+ "Hint_Blow": {
+  "zh": "吹灭",
+  "en": "Blow out",
+  "file": null,
+  "dur": 0
+ },
+ "Hint_Lighter": {
+  "zh": "拿出打火机",
+  "en": "Take out the lighter",
+  "file": null,
+  "dur": 0
+ },
+ "Hint_BlowMic": {
+  "zh": "请吹灭蜡烛",
+  "en": "Blow out the candles",
+  "file": null,
+  "dur": 0
+ },
+ "xb_pro_wish_dad": {
+  "zh": "爸爸，你也许一个！",
+  "en": "Daddy, you make one too!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_xb_pro_wish_dad.wav",
+  "dur": 0
+ },
+ "xb_loop1_call": {
+  "zh": "爸爸？",
+  "en": "Daddy?",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_xb_loop1_call.wav",
+  "dur": 0
+ },
+ "xb_loop1_call_2": {
+  "zh": "爸爸，你在哪儿呀？",
+  "en": "Daddy, where are you?",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_xb_loop1_call_2.wav",
+  "dur": 0
+ },
+ "Blow_Echo": {
+  "zh": "爸爸……一起吹。",
+  "en": "Daddy… blow together.",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Blow_Echo.wav",
+  "dur": 0
+ },
+ "Candle_All_Wash": {
+  "zh": "蜡烛都找齐啦！爸爸，先去洗手，再去厨房端蛋糕！",
+  "en": "All the candles are found! Daddy, wash your hands first, then get the cake!",
+  "file": null,
+  "dur": 0
+ },
+ "Wash_First": {
+  "zh": "爸爸，先洗手呀！便签上写着呢～",
+  "en": "Daddy, wash your hands first! It says so on the note~",
+  "file": null,
+  "dur": 0
+ },
+ "Open": {
+  "zh": "爸爸，今天是我生日哦！",
+  "en": "Daddy, today is my birthday!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Open.wav",
+  "dur": 0
+ },
+ "Lead_Room": {
+  "zh": "我把蜡烛藏在我房间啦，你来找呀！",
+  "en": "I hid the candles in my room. Come find them!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Lead_Room.wav",
+  "dur": 0
+ },
+ "Lead_Cake": {
+  "zh": "蛋糕！蛋糕！",
+  "en": "Cake! Cake!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Lead_Cake.wav",
+  "dur": 0
+ },
+ "Lead_Fast": {
+  "zh": "爸爸快点！",
+  "en": "Hurry, Daddy!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Lead_Fast.wav",
+  "dur": 0
+ },
+ "Lead_Star": {
+  "zh": "吃完饭我们去阳台看星星好不好？",
+  "en": "After dinner can we go look at the stars on the balcony?",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Lead_Star.wav",
+  "dur": 0
+ },
+ "Riddle_1": {
+  "zh": "我藏的那个呀，它跟我最厉害的朋友在一起！",
+  "en": "The one I hid? It's with my strongest friend!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Riddle_1.wav",
+  "dur": 0
+ },
+ "Riddle_2": {
+  "zh": "他会发光的！打怪兽的！",
+  "en": "He glows! He fights monsters!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Riddle_2.wav",
+  "dur": 0
+ },
+ "Candle_7_Hint": {
+  "zh": "最后一根在你口袋里呀！",
+  "en": "The last one's in your pocket!",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_7_Hint.wav",
+  "dur": 0
+ },
+ "Candle_Found_6": {
+  "zh": "找到一根！还差六根～",
+  "en": "Found one! Six more to go~",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_Found_6.wav",
+  "dur": 0
+ },
+ "Candle_Found_5": {
+  "zh": "找到一根！还差五根～",
+  "en": "Found one! Five more to go~",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_Found_5.wav",
+  "dur": 0
+ },
+ "Candle_Found_4": {
+  "zh": "找到一根！还差四根～",
+  "en": "Found one! Four more to go~",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_Found_4.wav",
+  "dur": 0
+ },
+ "Candle_Found_3": {
+  "zh": "找到一根！还差三根～",
+  "en": "Found one! Three more to go~",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_Found_3.wav",
+  "dur": 0
+ },
+ "Candle_Found_2": {
+  "zh": "找到一根！还差两根～",
+  "en": "Found one! Two more to go~",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_Found_2.wav",
+  "dur": 0
+ },
+ "Candle_Found_1": {
+  "zh": "找到一根！还差一根～",
+  "en": "Found one! One more to go~",
+  "file": "./assets/raw/Dream/Audio/VO/XiaoBao/VO_XB_Candle_Found_1.wav",
+  "dur": 0
+ },
+ "CodeBox_Help": {
+  "zh": "↑↓ 转动数字　←→ 换一位",
+  "en": "↑↓ Turn the dial　←→ Next digit",
+  "file": null,
+  "dur": 0
+ },
+ "CodeBox_Touch": {
+  "zh": "那是我的百宝箱！密码……不告诉你！",
+  "en": "That's my treasure box! The code… I'm not telling!",
+  "file": null,
+  "dur": 0
+ },
+ "CodeBox_Hint1": {
+  "zh": "是我最重要的日子呀！",
+  "en": "It's my most important day!",
+  "file": null,
+  "dur": 0
+ },
+ "CodeBox_Hint2": {
+  "zh": "妈妈在日历上画了圈圈的！",
+  "en": "Mom drew a circle on the calendar!",
+  "file": null,
+  "dur": 0
+ },
+ "CodeBox_Open": {
+  "zh": "哎呀！被你发现啦！不许告诉妈妈哦！",
+  "en": "Oh no! You found it! Don't tell Mom!",
+  "file": null,
+  "dur": 0
+ },
+ "CodeBox_Clip": {
+  "zh": "爸爸你别看嘛……还差三十二块呢。",
+  "en": "Don't look at it",
+  "file": null,
+  "dur": 0
+ },
+ "CodeBox_TopHelp": {
+  "zh": "鼠标点击 查看／拿起　[Q] 离开",
+  "en": "Click to look / pick up　[Q] Leave",
+  "file": null,
+  "dur": 0
+ },
+ "CodeBox_Hongbao": {
+  "zh": "那是奶奶和姥姥给的，我一块都没花！",
+  "en": "That's from Grandma and Nana. I didn't spend any of it!",
+  "file": null,
+  "dur": 0
+ },
+ "xb_piano_listen": {
+  "zh": "好听吗？爸爸！！这是我才学会的",
+  "en": "Did you like it? Daddy!! I just learned it",
+  "file": null,
+  "dur": 0
+ },
+ "MusicBox_Help": {
+  "zh": "↑↓ 转动数字　←→ 换一位",
+  "en": "↑↓ Turn the dial　←→ Next digit",
+  "file": null,
+  "dur": 0
+ },
+ "MusicBox_TopHelp": {
+  "zh": "鼠标点击 拿起蜡烛　[Q] 离开",
+  "en": "Click to pick up a candle　[Q] Leave",
+  "file": null,
+  "dur": 0
+ }
+}

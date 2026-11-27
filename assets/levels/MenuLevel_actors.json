@@ -1,0 +1,2490 @@
+[
+ {
+  "name": "WorldSettings-1",
+  "id": "WorldSettings",
+  "class": "WorldSettings",
+  "path": "/Script/Engine.WorldSettings",
+  "folder": "None",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ {
+  "name": "Brush0",
+  "id": "Brush_0",
+  "class": "Brush",
+  "path": "/Script/Engine.Brush",
+  "folder": "None",
+  "pos": [
+   290.0,
+   1870.0,
+   -7130.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    489.9999761581421,
+    2069.999969482422,
+    -7030.0
+   ],
+   [
+    200.0000238418579,
+    199.99996948242188,
+    100.0
+   ]
+  ]
+ },
+ {
+  "name": "PlayerStart1",
+  "id": "PlayerStart_1",
+  "class": "PlayerStart",
+  "path": "/Script/Engine.PlayerStart",
+  "folder": "VFX",
+  "pos": [
+   0.0,
+   -2480.0,
+   80.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.00000000000001
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    0.0,
+    -2536.0,
+    80.0
+   ],
+   [
+    128.0,
+    184.0,
+    128.0
+   ]
+  ]
+ },
+ {
+  "name": "PostProcessVolume0",
+  "id": "PostProcessVolume_0",
+  "class": "PostProcessVolume",
+  "path": "/Script/Engine.PostProcessVolume",
+  "folder": "VFX",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    100.0,
+    100.0,
+    100.0
+   ]
+  ]
+ },
+ {
+  "name": "ExponentialHeightFog1",
+  "id": "ExponentialHeightFog_1",
+  "class": "ExponentialHeightFog",
+  "path": "/Script/Engine.ExponentialHeightFog",
+  "folder": "VFX",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    128.0,
+    128.0,
+    128.0
+   ]
+  ]
+ },
+ {
+  "name": "SkySphereBlueprint",
+  "id": "SkySphereBlueprint_96",
+  "class": "BP_Sky_Sphere_C",
+  "path": "/Engine/EngineSky/BP_Sky_Sphere.BP_Sky_Sphere_C",
+  "folder": "VFX",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1638400.0,
+    1638400.0,
+    1638400.0
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "SkySphereMesh",
+    "mesh": "/Engine/EngineSky/SM_SkySphere.SM_SkySphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "P_Steam_Lit",
+  "id": "P_Steam_Lit_48",
+  "class": "Emitter",
+  "path": "/Script/Engine.Emitter",
+  "folder": "VFX",
+  "pos": [
+   -170.0,
+   -2651.873291015625,
+   49.02467346191406
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    -23.741477966308594,
+    -2677.1092834472656,
+    106.36454772949219
+   ],
+   [
+    350.3446273803711,
+    316.6933898925781,
+    309.09686279296875
+   ]
+  ]
+ },
+ {
+  "name": "Portal",
+  "id": "Portal_3",
+  "class": "Portal_C",
+  "path": "/Game/Dream/Core/HorrorEngine/Blueprints/Assets/Interactables/Portal.Portal_C",
+  "folder": "Blueprints",
+  "pos": [
+   -372.30889892578125,
+   -2679.298583984375,
+   9.999999974752427e-07
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    -372.30889892578125,
+    -2679.298583984375,
+    58.00000099999998
+   ],
+   [
+    228.00000000000003,
+    100.0,
+    170.00000000000006
+   ]
+  ],
+  "lights": [
+   {
+    "comp": "PortalLight",
+    "type": "PointLightComponent",
+    "pos": [
+     -372.30889892578125,
+     -2679.298583984375,
+     128.000001
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "intensity": 2000.0,
+    "color": [
+     121,
+     222,
+     255
+    ],
+    "visible": true,
+    "shadows": true,
+    "intensity_units": "<LightUnits.UNITLESS: 0>",
+    "attenuation_radius": 1000.0,
+    "source_radius": 0.0,
+    "use_temperature": false,
+    "temperature": 6500.0
+   }
+  ],
+  "meshes": [
+   {
+    "comp": "PortalAdd",
+    "mesh": "/Game/Dream/Core/HorrorEngine/Meshes/Portal_SM.Portal_SM",
+    "visible": true
+   },
+   {
+    "comp": "Portal",
+    "mesh": "/Game/Dream/Core/HorrorEngine/Meshes/Portal_SM.Portal_SM",
+    "visible": false
+   }
+  ]
+ },
+ {
+  "name": "Amb_MenuBGM",
+  "id": "AmbientSound_1",
+  "class": "AmbientSound",
+  "path": "/Script/Engine.AmbientSound",
+  "folder": "Dream/Audio",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": true,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    16.0,
+    16.0,
+    16.0
+   ]
+  ]
+ },
+ {
+  "name": "MENU_Table",
+  "id": "StaticMeshActor_0",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   3000.0,
+   3048.940420150757,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.6,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3000.0000183105467,
+    3048.940420150757,
+    39.030189514160156
+   ],
+   [
+    72.61152954101544,
+    100.39199829101562,
+    39.42994689941406
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Furniture/SM_Table_A.SM_Table_A",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Floor",
+  "id": "StaticMeshActor_2",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   3000.0,
+   3000.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   40.0,
+   40.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3000.0,
+    3000.0,
+    0.0
+   ],
+   [
+    2000.0,
+    2000.0,
+    8.040613564774899e-15
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_ChairFar",
+  "id": "StaticMeshActor_3",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   2913.2391603656074,
+   3105.5563669480807,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -49.34500122070312
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2913.0548385508964,
+    3105.7709752391333,
+    50.54581832885742
+   ],
+   [
+    31.802514386652092,
+    32.01653801413704,
+    50.47931671142578
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Furniture/SM_Chair_kitchen.SM_Chair_kitchen",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_ChairNear",
+  "id": "StaticMeshActor_4",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   3030.8383587972994,
+   3158.560703935634,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -129.34500122070315
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3030.8383500668433,
+    3158.5606962946686,
+    45.39433670043945
+   ],
+   [
+    32.364284063411105,
+    32.70082950158394,
+    45.50980758666992
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Furniture/SM_Chair_wooden.SM_Chair_wooden",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Lighter",
+  "id": "StaticMeshActor_6",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   2987.0060951431274,
+   3004.0204934612275,
+   78.296276385877
+  ],
+  "rot": [
+   -4.5474735088646397e-13,
+   9.042517727548045e-15,
+   -19.99999999999971
+  ],
+  "scale": [
+   0.75,
+   0.75,
+   0.75
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2987.0060951431274,
+    3004.0204934612275,
+    78.76331562826381
+   ],
+   [
+    2.0457968485575293,
+    2.467515061297945,
+    0.46703924238683214
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Core/HorrorEngine/Meshes/Lighter_Off_SM.Lighter_Off_SM",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Candle6",
+  "id": "StaticMeshActor_7",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2957.7748014908125,
+   3033.8520379478373,
+   96.43157200715461
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.005333333333333333,
+   0.005333333333333333,
+   0.04666666666666667
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2957.7748014908125,
+    3033.8520379478373,
+    96.43157200715461
+   ],
+   [
+    0.3089215815143689,
+    0.3089215815143689,
+    2.3333333333333286
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Candle5",
+  "id": "StaticMeshActor_8",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2965.286104210633,
+   3032.023778055613,
+   96.6200804780078
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.005333333333333333,
+   0.005333333333333333,
+   0.04666666666666667
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2965.286104210633,
+    3032.023778055613,
+    96.6200804780078
+   ],
+   [
+    0.3089215815143689,
+    0.3089215815143689,
+    2.3333333333333286
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Berry2",
+  "id": "StaticMeshActor_9",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2955.4110291601346,
+   3024.79785357794,
+   88.87600682478666
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.014666666666666665,
+   0.014666666666666665,
+   0.014666666666666665
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2955.4110291050356,
+    3024.797853587655,
+    88.87600682478666
+   ],
+   [
+    0.8495343491645144,
+    0.8495343491645144,
+    0.7333333333333343
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Berry5",
+  "id": "StaticMeshActor_10",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2967.5422788232177,
+   3022.6587868173383,
+   88.87600682478666
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.014666666666666665,
+   0.014666666666666665,
+   0.014666666666666665
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2967.5422787681186,
+    3022.6587868270535,
+    88.87600682478666
+   ],
+   [
+    0.8495343491645144,
+    0.8495343491645144,
+    0.7333333333333343
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Berry4",
+  "id": "StaticMeshActor_11",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2963.362599912399,
+   3019.7321442040575,
+   88.87600682478666
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.014666666666666665,
+   0.014666666666666665,
+   0.014666666666666665
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2963.3625998573,
+    3019.7321442137727,
+    88.87600682478666
+   ],
+   [
+    0.8495343491645144,
+    0.8495343491645144,
+    0.7333333333333343
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Berry3",
+  "id": "StaticMeshActor_12",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2958.3376717734154,
+   3020.6181746671214,
+   88.87600682478666
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.014666666666666665,
+   0.014666666666666665,
+   0.014666666666666665
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2958.3376717183164,
+    3020.6181746768366,
+    88.87600682478666
+   ],
+   [
+    0.8495343491645144,
+    0.8495343491645144,
+    0.7333333333333343
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Berry1",
+  "id": "StaticMeshActor_13",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2956.2970596231985,
+   3029.8227817169236,
+   88.87600682478666
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.014666666666666665,
+   0.014666666666666665,
+   0.014666666666666665
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2956.2970595680995,
+    3029.822781726639,
+    88.87600682478666
+   ],
+   [
+    0.8495343491645144,
+    0.8495343491645144,
+    0.7333333333333343
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Berry6",
+  "id": "StaticMeshActor_14",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2968.4283092862815,
+   3027.683714956322,
+   88.87600682478666
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.014666666666666665,
+   0.014666666666666665,
+   0.014666666666666665
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2968.4283092311825,
+    3027.6837149660373,
+    88.87600682478666
+   ],
+   [
+    0.8495343491645144,
+    0.8495343491645144,
+    0.7333333333333343
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Berry0",
+  "id": "StaticMeshActor_15",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2960.476738534017,
+   3032.7494243302044,
+   88.87600682478666
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.014666666666666665,
+   0.014666666666666665,
+   0.014666666666666665
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2960.476738478918,
+    3032.7494243399196,
+    88.87600682478666
+   ],
+   [
+    0.8495343491645144,
+    0.8495343491645144,
+    0.7333333333333343
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_CakeBody",
+  "id": "StaticMeshActor_16",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2963.458269230961,
+   3025.1846709574597,
+   89.4510897064209
+  ],
+  "rot": [
+   3.277212629051422e-14,
+   4.075047504848067e-14,
+   -120.0000000000001
+  ],
+  "scale": [
+   0.002,
+   0.002,
+   0.002
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2959.955792491658,
+    3025.9711935270343,
+    90.33022984313965
+   ],
+   [
+    27.64419653245932,
+    27.68426523332664,
+    11.459328613281272
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Fab/Birthday_Cake__3D_Scan_/scene/StaticMeshes/scene.scene",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Plate",
+  "id": "StaticMeshActor_17",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2961.919669223208,
+   3026.240784267131,
+   82.14267349145332
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.19999999999999998,
+   0.19999999999999998,
+   0.006666666666666666
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2961.919669223208,
+    3026.240784267131,
+    82.14267349145332
+   ],
+   [
+    11.584559306791562,
+    11.584559306791562,
+    0.3333333333333428
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Berry7",
+  "id": "StaticMeshActor_18",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2965.5016666730007,
+   3031.8633938671405,
+   88.87600682478666
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.014666666666666665,
+   0.014666666666666665,
+   0.014666666666666665
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2965.5016666179017,
+    3031.8633938768558,
+    88.87600682478666
+   ],
+   [
+    0.8495343491645144,
+    0.8495343491645144,
+    0.7333333333333343
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Candle4",
+  "id": "StaticMeshActor_19",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2966.3177446703758,
+   3028.5880682341353,
+   96.62105636498848
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.005333333333333333,
+   0.005333333333333333,
+   0.04666666666666667
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2966.3177446703758,
+    3028.5880682341353,
+    96.62105636498848
+   ],
+   [
+    0.3089215815143689,
+    0.3089215815143689,
+    2.3333333333333286
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Candle3",
+  "id": "StaticMeshActor_20",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2965.2169304823465,
+   3021.1816723649868,
+   96.15968383055448
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.005333333333333333,
+   0.005333333333333333,
+   0.04666666666666667
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2965.2169304823465,
+    3021.1816723649868,
+    96.15968383055448
+   ],
+   [
+    0.3089215815143689,
+    0.3089215815143689,
+    2.3333333333333286
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Candle2",
+  "id": "StaticMeshActor_21",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2962.3516668053126,
+   3018.8811937406385,
+   97.43460036020994
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.005333333333333333,
+   0.005333333333333333,
+   0.04666666666666667
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2962.3516668053126,
+    3018.8811937406385,
+    97.43460036020994
+   ],
+   [
+    0.3089215815143689,
+    0.3089215815143689,
+    2.3333333333333286
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Candle1",
+  "id": "StaticMeshActor_22",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2955.42156540213,
+   3020.5061737449087,
+   97.79555873773018
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.005333333333333333,
+   0.005333333333333333,
+   0.04666666666666667
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2955.42156540213,
+    3020.5061737449087,
+    97.79555873773018
+   ],
+   [
+    0.3089215815143689,
+    0.3089215815143689,
+    2.3333333333333286
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cake_Candle0",
+  "id": "StaticMeshActor_23",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Cake",
+  "pos": [
+   2953.38466871338,
+   3027.7457352325587,
+   97.07167642018715
+  ],
+  "rot": [
+   5.311777830297654e-15,
+   2.461006865935109e-14,
+   79.999999999999
+  ],
+  "scale": [
+   0.005333333333333333,
+   0.005333333333333333,
+   0.04666666666666667
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2953.38466871338,
+    3027.7457352325587,
+    97.07167642018715
+   ],
+   [
+    0.3089215815143689,
+    0.3089215815143689,
+    2.3333333333333286
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Cam_Title",
+  "id": "CineCameraActor_0",
+  "class": "CineCameraActor",
+  "path": "/Script/CinematicCamera.CineCameraActor",
+  "folder": "RewindMenu",
+  "pos": [
+   3048.23152923584,
+   2983.704599380493,
+   128.6749298095703
+  ],
+  "rot": [
+   6.960875417127527,
+   -30.711815955384278,
+   139.98005717225126
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ {
+  "name": "MENU_Moon",
+  "id": "RectLight_0",
+  "class": "RectLight",
+  "path": "/Script/Engine.RectLight",
+  "folder": "RewindMenu",
+  "pos": [
+   3005.0,
+   3090.0,
+   136.7
+  ],
+  "rot": [
+   -5.380311494428325e-07,
+   -46.52603105829741,
+   -95.71059313749966
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3005.0,
+    3090.0,
+    136.7
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "comp": "LightComponent0",
+    "type": "RectLightComponent",
+    "pos": [
+     3005.0,
+     3090.0,
+     136.7
+    ],
+    "rot": [
+     -5.380311494428325e-07,
+     -46.52603105829741,
+     -95.71059313749966
+    ],
+    "intensity": 1.100000023841858,
+    "color": [
+     203,
+     226,
+     240
+    ],
+    "visible": true,
+    "shadows": true,
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "attenuation_radius": 800.0,
+    "use_temperature": false,
+    "temperature": 6500.0
+   }
+  ]
+ },
+ {
+  "name": "MENU_CakeWarm",
+  "id": "PointLight_0",
+  "class": "PointLight",
+  "path": "/Script/Engine.PointLight",
+  "folder": "RewindMenu",
+  "pos": [
+   2962.2474068132183,
+   3047.1233213933783,
+   97.6
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2962.2474068132183,
+    3047.1233213933783,
+    97.6
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "comp": "LightComponent0",
+    "type": "PointLightComponent",
+    "pos": [
+     2962.2474068132183,
+     3047.1233213933783,
+     97.6
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "intensity": 0.5,
+    "color": [
+     255,
+     176,
+     112
+    ],
+    "visible": true,
+    "shadows": false,
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "attenuation_radius": 915.7996826171875,
+    "source_radius": 163.4867401123047,
+    "use_temperature": false,
+    "temperature": 6500.0
+   }
+  ]
+ },
+ {
+  "name": "MENU_PPV",
+  "id": "PostProcessVolume_1",
+  "class": "PostProcessVolume",
+  "path": "/Script/Engine.PostProcessVolume",
+  "folder": "RewindMenu",
+  "pos": [
+   3000.0,
+   3040.0,
+   79.6
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   6.0,
+   6.0,
+   4.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3000.0,
+    3040.0,
+    79.60000000000002
+   ],
+   [
+    600.0,
+    600.0,
+    400.0
+   ]
+  ]
+ },
+ {
+  "name": "MENU_Wall0",
+  "id": "StaticMeshActor_36",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   3300.0,
+   3040.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.2,
+   6.2,
+   4.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3300.0,
+    3040.0,
+    200.0
+   ],
+   [
+    10.0,
+    310.0,
+    200.0
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Wall1",
+  "id": "StaticMeshActor_37",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   2700.0,
+   3040.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.2,
+   6.2,
+   4.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2700.0,
+    3040.0,
+    200.0
+   ],
+   [
+    10.0,
+    310.0,
+    200.0
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Wall2",
+  "id": "StaticMeshActor_38",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   3000.0,
+   3340.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   6.2,
+   0.2,
+   4.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3000.0,
+    3340.0,
+    200.0
+   ],
+   [
+    310.0,
+    10.0,
+    200.0
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Wall3",
+  "id": "StaticMeshActor_39",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu",
+  "pos": [
+   3000.0,
+   2740.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   6.2,
+   0.2,
+   4.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3000.0,
+    2740.0,
+    200.0
+   ],
+   [
+    310.0,
+    10.0,
+    200.0
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Clutter_BeerCan2",
+  "id": "StaticMeshActor_63",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Clutter",
+  "pos": [
+   3037.3582401275635,
+   3049.3785871886353,
+   82.0
+  ],
+  "rot": [
+   90.00000000000001,
+   0.0,
+   25.000000000000014
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": true,
+  "bounds": [
+   [
+    3034.6369363903605,
+    3055.2144435783152,
+    82.00000011920929
+   ],
+   [
+    6.1330851275488385,
+    7.440005816656139,
+    3.813735842704773
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Kitchen_supplies/SM_Beer_can.SM_Beer_can",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Clutter_Pencils",
+  "id": "StaticMeshActor_68",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Clutter",
+  "pos": [
+   2995.9908,
+   3016.1476000000002,
+   79.28805015683174
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   30.000000000000025
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2995.9908071525574,
+    3016.1475876114073,
+    79.63275328166783
+   ],
+   [
+    9.57806320538657,
+    7.7941961228971195,
+    0.3702418338507414
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Small_table_props/SM_Pencils.SM_Pencils",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Clutter_PostIt",
+  "id": "StaticMeshActor_69",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Clutter",
+  "pos": [
+   3009.3147349351884,
+   3018.4553705444337,
+   79.40620077848435
+  ],
+  "rot": [
+   -0.0,
+   0.0,
+   14.999999999999998
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3011.336247331414,
+    3020.942552769935,
+    79.75090394802392
+   ],
+   [
+    9.278941441040843,
+    8.01195997033301,
+    0.3702417891472578
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Small_table_props/SM_Pencil_post_it.SM_Pencil_post_it",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_KeyWarm",
+  "id": "SpotLight_2",
+  "class": "SpotLight",
+  "path": "/Script/Engine.SpotLight",
+  "folder": "RewindMenu",
+  "pos": [
+   3071.1633377075195,
+   3010.0,
+   178.9361717224121
+  ],
+  "rot": [
+   8.714573044060799e-07,
+   -53.806697145719546,
+   139.3987053549955
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3017.361381647559,
+    3056.115962337109,
+    82.09265081448335
+   ],
+   [
+    154.88465441316612,
+    148.87310889620085,
+    144.08442884398903
+   ]
+  ],
+  "lights": [
+   {
+    "comp": "LightComponent0",
+    "type": "SpotLightComponent",
+    "pos": [
+     3071.1633377075195,
+     3010.0,
+     178.9361717224121
+    ],
+    "rot": [
+     8.714573044060799e-07,
+     -53.806697145719546,
+     139.3987053549955
+    ],
+    "intensity": 1.7999999523162842,
+    "color": [
+     255,
+     235,
+     206
+    ],
+    "visible": true,
+    "shadows": true,
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "attenuation_radius": 220.0,
+    "source_radius": 10.0,
+    "inner_cone_angle": 28.0,
+    "outer_cone_angle": 52.0,
+    "use_temperature": false,
+    "temperature": 3900.0
+   }
+  ]
+ },
+ {
+  "name": "MENU_Clutter_Mug",
+  "id": "StaticMeshActor_24",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Clutter",
+  "pos": [
+   2978.0394134897733,
+   3000.052895080566,
+   80.05064990578909
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -45.0
+  ],
+  "scale": [
+   0.85,
+   0.85,
+   0.85
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2977.672778113583,
+    2999.6862597043755,
+    84.16464963388933
+   ],
+   [
+    7.338707894771687,
+    7.338707894771687,
+    4.114000531299183
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/Props/Bedroom/Meshes/SM_BR_Mug.SM_BR_Mug",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Clutter_Books",
+  "id": "StaticMeshActor_25",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Clutter",
+  "pos": [
+   2967.5978593521118,
+   3078.8270719848633,
+   78.70540356636047
+  ],
+  "rot": [
+   1.2533477134379887e-14,
+   1.1161116195621381e-14,
+   -57.99999999999929
+  ],
+  "scale": [
+   0.65,
+   0.65,
+   0.65
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2967.59787637101,
+    3078.8270775027386,
+    87.04525065422058
+   ],
+   [
+    15.373256781856071,
+    12.99333028949377,
+    8.345250654220592
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Books/SM_Book_set_E.SM_Book_set_E",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "SM_PhotoFrame_01_Family2007",
+  "id": "StaticMeshActor_28",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "None",
+  "pos": [
+   3002.262630126677,
+   3072.497221661027,
+   78.46013895096718
+  ],
+  "rot": [
+   -19.999999999999833,
+   -1.7055724479348108e-13,
+   -160.00000000000074
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3000.738749710695,
+    3076.684048693886,
+    84.99715581242683
+   ],
+   [
+    11.403447699940898,
+    8.395531049799956,
+    8.145220040102544
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Interactables/CheckInf/Photos/Frames/SM_PhotoFrame_01_Family2007.SM_PhotoFrame_01_Family2007",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_CakeWarm2",
+  "id": "PointLight_1",
+  "class": "PointLight",
+  "path": "/Script/Engine.PointLight",
+  "folder": "RewindMenu",
+  "pos": [
+   2948.941508333618,
+   3133.7265247734986,
+   126.67024192810058
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2948.941508333618,
+    3133.7265247734986,
+    126.67024192810058
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "comp": "LightComponent0",
+    "type": "PointLightComponent",
+    "pos": [
+     2948.941508333618,
+     3133.7265247734986,
+     126.67024192810058
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "intensity": 0.5,
+    "color": [
+     255,
+     176,
+     112
+    ],
+    "visible": true,
+    "shadows": false,
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "attenuation_radius": 915.7996826171875,
+    "source_radius": 163.4867401123047,
+    "use_temperature": false,
+    "temperature": 6500.0
+   }
+  ]
+ },
+ {
+  "name": "MENU_CakeWarm3",
+  "id": "PointLight_2",
+  "class": "PointLight",
+  "path": "/Script/Engine.PointLight",
+  "folder": "RewindMenu",
+  "pos": [
+   2948.941508,
+   3015.656737020874,
+   138.96996085681153
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2948.941508,
+    3015.656737020874,
+    138.96996085681153
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "comp": "LightComponent0",
+    "type": "PointLightComponent",
+    "pos": [
+     2948.941508,
+     3015.656737020874,
+     138.96996085681153
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "intensity": 0.5,
+    "color": [
+     255,
+     176,
+     112
+    ],
+    "visible": true,
+    "shadows": false,
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "attenuation_radius": 915.7996826171875,
+    "source_radius": 163.4867401123047,
+    "use_temperature": false,
+    "temperature": 6500.0
+   }
+  ]
+ },
+ {
+  "name": "MENU_Clutter_BeerCan3",
+  "id": "StaticMeshActor_29",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Clutter",
+  "pos": [
+   2971.5700581845476,
+   3066.9645868812563,
+   82.9521377889379
+  ],
+  "rot": [
+   -89.99999999999983,
+   -14.999999999999952,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2971.570058844578,
+    3060.5254321361767,
+    82.95213748866878
+   ],
+   [
+    4.614889853576187,
+    6.457780717872083,
+    4.655858023321585
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Kitchen_supplies/SM_Beer_can.SM_Beer_can",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_Clutter_BeerCan4",
+  "id": "StaticMeshActor_30",
+  "class": "StaticMeshActor",
+  "path": "/Script/Engine.StaticMeshActor",
+  "folder": "RewindMenu/Clutter",
+  "pos": [
+   3014.690747457428,
+   3056.7926017318728,
+   78.718626
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -14.999999999999996
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    3014.6907481174585,
+    3056.7926014316035,
+    85.15778074507958
+   ],
+   [
+    4.614889853576187,
+    4.655858023321343,
+    6.457780717872083
+   ]
+  ],
+  "meshes": [
+   {
+    "comp": "StaticMeshComponent0",
+    "mesh": "/Game/Dream/Art/AtmosphericHouse/Meshes/Meshes_props/Kitchen_supplies/SM_Beer_can.SM_Beer_can",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MENU_DVMenu",
+  "id": "BP_DVMenu_C_0",
+  "class": "BP_DVMenu_C",
+  "path": "/Game/Dream/Map/MenuScene/BP_DVMenu.BP_DVMenu_C",
+  "folder": "RewindMenu",
+  "pos": [
+   2997.9974851608276,
+   3040.0,
+   78.29626964892812
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.3119055735501384,
+   1.3119055735501384,
+   1.3119055735501384
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    2997.993229439918,
+    3039.9951143348076,
+    78.53992196569874
+   ],
+   [
+    19.67193196714561,
+    18.129123350726786,
+    16.24365231677062
+   ]
+  ],
+  "lights": [
+   {
+    "comp": "ScreenLight",
+    "type": "RectLightComponent",
+    "pos": [
+     2993.7993873254673,
+     3028.8488026248237,
+     86.16770309022894
+    ],
+    "rot": [
+     1.607818487236139e-07,
+     19.835746541342182,
+     -61.1678567109296
+    ],
+    "intensity": 0.0,
+    "color": [
+     108,
+     144,
+     255
+    ],
+    "visible": true,
+    "shadows": false,
+    "intensity_units": "<LightUnits.UNITLESS: 0>",
+    "attenuation_radius": 60.0,
+    "use_temperature": false,
+    "temperature": 6500.0
+   }
+  ],
+  "meshes": [
+   {
+    "comp": "DV",
+    "mesh": "/Game/Dream/Art/Props/DV/Menu/SM_DV_Meshy.SM_DV_Meshy",
+    "visible": true
+   },
+   {
+    "comp": "Screen",
+    "mesh": "/Game/Dream/Art/Props/DV/Menu/SM_MenuDVScreen.SM_MenuDVScreen",
+    "visible": true
+   }
+  ]
+ },
+ {
+  "name": "MenuLevel1",
+  "id": "MenuLevel_C_1",
+  "class": "MenuLevel_C",
+  "path": "/Game/Dream/Map/MenuLevel.MenuLevel_C",
+  "folder": "None",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": true,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ {
+  "name": "BuoyancyManager0",
+  "id": "BuoyancyManager_0",
+  "class": "BuoyancyManager",
+  "path": "/Script/Water.BuoyancyManager",
+  "folder": "None",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": false,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ {
+  "name": "DefaultPhysicsVolume0",
+  "id": "DefaultPhysicsVolume_0",
+  "class": "DefaultPhysicsVolume",
+  "path": "/Script/Engine.DefaultPhysicsVolume",
+  "folder": "None",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": true,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ {
+  "name": "GameplayDebuggerPlayerManager0",
+  "id": "GameplayDebuggerPlayerManager_0",
+  "class": "GameplayDebuggerPlayerManager",
+  "path": "/Script/GameplayDebugger.GameplayDebuggerPlayerManager",
+  "folder": "None",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": true,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ {
+  "name": "AbstractNavData-Default",
+  "id": "AbstractNavData-Default",
+  "class": "AbstractNavData",
+  "path": "/Script/NavigationSystem.AbstractNavData",
+  "folder": "None",
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tags": [],
+  "hidden": true,
+  "bounds": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ }
+]
