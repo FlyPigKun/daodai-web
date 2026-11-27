@@ -23,7 +23,12 @@
 "cls": "BP_CodeBox",
 "dot": false,
 "name": "百宝箱",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "BP_DreamArchive": {
 "cls": "BP_DreamArchive",
@@ -61,7 +66,12 @@
 "cls": "BP_MusicBox",
 "dot": false,
 "name": "八音盒",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "BP_Note_Cake": {
 "cls": "BP_Note_Cake",
@@ -445,31 +455,56 @@
 "cls": "BP_BirthdayCandle",
 "dot": true,
 "name": "生日蜡烛",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+20.0,
+20.0,
+15.0
+]
 },
 "Prologue_Candle2": {
 "cls": "BP_BirthdayCandle",
 "dot": true,
 "name": "生日蜡烛",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "Prologue_Candle4": {
 "cls": "BP_BirthdayCandle",
 "dot": true,
 "name": "生日蜡烛",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "Prologue_Candle5": {
 "cls": "BP_BirthdayCandle",
 "dot": true,
 "name": "生日蜡烛",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "Prologue_Candle6": {
 "cls": "BP_BirthdayCandle",
 "dot": true,
 "name": "生日蜡烛",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "Prologue_CandleItem": {
 "cls": "BP_CandleItem",
@@ -489,7 +524,12 @@
 "name": "电闸箱",
 "verb": "打开",
 "locked": false,
-"sliderLocked": false
+"sliderLocked": false,
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "Prologue_Lighter": {
 "cls": "Lighter",
@@ -507,13 +547,23 @@
 "cls": "BP_ShrinePuddle",
 "dot": false,
 "name": "水洼",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "Prologue_Tripod": {
 "cls": "BP_PrologueTripod",
 "dot": false,
 "name": "三脚架",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+32.0,
+32.0,
+32.0
+]
 },
 "RestroomDoor": {
 "cls": "BP_OpenDoor",
@@ -543,7 +593,12 @@
 "cls": "ShowerCurtain",
 "dot": false,
 "name": "浴帘",
-"verb": "使用"
+"verb": "使用",
+"useBox": [
+25.0,
+178.0,
+103.0
+]
 },
 "ShrineRoomDoor": {
 "cls": "BP_OpenDoor",
