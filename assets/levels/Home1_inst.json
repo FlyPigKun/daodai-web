@@ -1,0 +1,670 @@
+{
+"BackHallDoor": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"BalconyDoor": {
+"cls": "BP_BalconyDoor",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"BP_BathroomSink": {
+"cls": "BP_BathroomSink",
+"dot": false,
+"name": "柜门",
+"verb": "使用"
+},
+"BP_CodeBox": {
+"cls": "BP_CodeBox",
+"dot": false,
+"name": "百宝箱",
+"verb": "使用"
+},
+"BP_DreamArchive": {
+"cls": "BP_DreamArchive",
+"dot": true,
+"hide": true,
+"name": "",
+"verb": "使用",
+"disabled": true
+},
+"BP_FamilyBreaker0": {
+"cls": "BP_FamilyBreaker",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"BP_FamilyBreaker1": {
+"cls": "BP_FamilyBreaker",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"BP_FamilyBreaker2": {
+"cls": "BP_FamilyBreaker",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"BP_FamilyBreaker3": {
+"cls": "BP_FamilyBreaker",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"BP_MusicBox": {
+"cls": "BP_MusicBox",
+"dot": false,
+"name": "八音盒",
+"verb": "使用"
+},
+"BP_Note_Cake": {
+"cls": "BP_Note_Cake",
+"dot": true,
+"name": "便签",
+"verb": "阅读"
+},
+"BP_Photo_FatherSon": {
+"cls": "BP_Photo_FatherSon",
+"dot": false,
+"name": "相框",
+"verb": "阅读"
+},
+"BP_Piano": {
+"cls": "BP_Piano",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"BP_Recorder": {
+"cls": "BP_Recorder",
+"dot": false,
+"name": "录音机",
+"verb": "使用"
+},
+"BP_SinkFaucet96": {
+"cls": "BP_SinkFaucet",
+"dot": false,
+"name": "水龙头",
+"verb": "使用"
+},
+"BP_Toilet2": {
+"cls": "BP_Toilet_E",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"EastCorridorDoor": {
+"cls": "BP_BoltDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": true
+},
+"FamilyBox_CarryStool": {
+"cls": "BP_CarryStool",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"FamilyBox_LightsPuzzle": {
+"cls": "BP_HomeFusePuzzle",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"FamilyBox_PlaceGhost": {
+"cls": "BP_PlaceGhost",
+"dot": true,
+"name": "放稳",
+"verb": "使用"
+},
+"FamilyPowerBox_5F": {
+"cls": "BP_FamilyPowerBox",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_Bounce_Bath": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_Bounce_Corridor": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_Bounce_DiningPendant": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_Bounce_Kitchen1": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_Bounce_LivingFan": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_Bounce_Master": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_Bounce_SonRoom": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_Bounce_Study": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"HL26_PianoBounce": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"Home1_News_1009": {
+"cls": "BP_DD_News_1009",
+"dot": true,
+"name": "都市晚报",
+"verb": "阅读"
+},
+"Home1_News_1011": {
+"cls": "BP_DD_News_1011",
+"dot": true,
+"name": "都市晚报",
+"verb": "阅读"
+},
+"Home1_News_1016": {
+"cls": "BP_DD_News_1016",
+"dot": true,
+"name": "都市晚报",
+"verb": "阅读"
+},
+"Home1_News_1017": {
+"cls": "BP_DD_News_1017",
+"dot": false,
+"name": "都市晚报",
+"verb": "阅读"
+},
+"Home1_Note_Candle": {
+"cls": "BP_Note_Candle",
+"dot": true,
+"name": "便签",
+"verb": "拾取"
+},
+"HomeGate": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": true,
+"sliderLocked": false
+},
+"IronDoor_17": {
+"cls": "BP_IronDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": true,
+"sliderLocked": false
+},
+"IronDoor_18": {
+"cls": "BP_IronDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": true,
+"sliderLocked": false
+},
+"IronDoor_20": {
+"cls": "BP_IronDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": true,
+"sliderLocked": false
+},
+"IronDoor_21": {
+"cls": "BP_IronDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": true,
+"sliderLocked": false
+},
+"IronDoor_22": {
+"cls": "BP_IronDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": true,
+"sliderLocked": false
+},
+"KitchenBackSlidingDoor": {
+"cls": "BP_KitchenSlidingDoor",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"KitchenSlidingDoor": {
+"cls": "BP_KitchenSlidingDoor",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_Bath": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_Corridor": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_DiningPendant": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_HallNearStudy": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_HallNearStudy2": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_HallTurn": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_Kitchen1": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_LivingFan": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_Master": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_SonRoom": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_Study": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LTS_StudyDesk": {
+"cls": "Light_Spot",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_Balcony": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_Bath": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_Corridor": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_DiningPendant": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_HallNearStudy": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_HallNearStudy2": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_HallTurn": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_Kitchen1": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_LivingFan": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_Master": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_SonRoom": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"LT_Study": {
+"cls": "Light_Point",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"MasterRoomDoor": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": true,
+"sliderLocked": false
+},
+"NorthCorridorEastDoor": {
+"cls": "BP_BoltDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": true
+},
+"Prologue_Camera": {
+"cls": "BP_PrologueCamera",
+"dot": true,
+"name": "照相机",
+"verb": "拾取"
+},
+"Prologue_Candle1": {
+"cls": "BP_BirthdayCandle",
+"dot": true,
+"name": "生日蜡烛",
+"verb": "使用"
+},
+"Prologue_Candle2": {
+"cls": "BP_BirthdayCandle",
+"dot": true,
+"name": "生日蜡烛",
+"verb": "使用"
+},
+"Prologue_Candle4": {
+"cls": "BP_BirthdayCandle",
+"dot": true,
+"name": "生日蜡烛",
+"verb": "使用"
+},
+"Prologue_Candle5": {
+"cls": "BP_BirthdayCandle",
+"dot": true,
+"name": "生日蜡烛",
+"verb": "使用"
+},
+"Prologue_Candle6": {
+"cls": "BP_BirthdayCandle",
+"dot": true,
+"name": "生日蜡烛",
+"verb": "使用"
+},
+"Prologue_CandleItem": {
+"cls": "BP_CandleItem",
+"dot": false,
+"name": "蜡烛",
+"verb": "拾取"
+},
+"Prologue_Fuse": {
+"cls": "BP_Fuse",
+"dot": true,
+"name": "保险丝",
+"verb": "拾取"
+},
+"Prologue_FuseBox": {
+"cls": "BP_FuseBox",
+"dot": false,
+"name": "电闸箱",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"Prologue_Lighter": {
+"cls": "Lighter",
+"dot": true,
+"name": "打火机",
+"verb": "拾取"
+},
+"Prologue_Mop": {
+"cls": "BP_Mop",
+"dot": true,
+"name": "拖把",
+"verb": "拾取"
+},
+"Prologue_ShrinePuddle": {
+"cls": "BP_ShrinePuddle",
+"dot": false,
+"name": "水洼",
+"verb": "使用"
+},
+"Prologue_Tripod": {
+"cls": "BP_PrologueTripod",
+"dot": false,
+"name": "三脚架",
+"verb": "使用"
+},
+"RestroomDoor": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"RoughRoomDoor_N": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"RoughRoomDoor_S": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"ShowerCurtain": {
+"cls": "ShowerCurtain",
+"dot": false,
+"name": "浴帘",
+"verb": "使用"
+},
+"ShrineRoomDoor": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"SonRoomDoor": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"SouthRoomDoor": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"StudyRoomDoor": {
+"cls": "BP_OpenDoor",
+"dot": false,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"ST_CRT": {
+"cls": "BP_CRTComputer",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"SW2_IronDoor_4F_B": {
+"cls": "BP_IronDoor",
+"dot": true,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"SW2_IronDoor_6F_E": {
+"cls": "BP_IronDoor",
+"dot": true,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"SW2_IronDoor_6F_W": {
+"cls": "BP_IronDoor",
+"dot": true,
+"name": "",
+"verb": "打开",
+"locked": false,
+"sliderLocked": false
+},
+"SW_Bath": {
+"cls": "Controller_Button",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"SW_Corridor": {
+"cls": "Controller_Button",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"SW_Dining": {
+"cls": "Controller_Button",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"SW_Kitchen": {
+"cls": "Controller_Button",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"SW_Living": {
+"cls": "Controller_Button",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"SW_Master": {
+"cls": "Controller_Button",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"SW_SonRoom": {
+"cls": "Controller_Button",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"SW_Study": {
+"cls": "Controller_Button",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"TV_Old": {
+"cls": "TV_Old",
+"dot": false,
+"name": "",
+"verb": "使用"
+},
+"VHS_Player": {
+"cls": "VHS_Player",
+"dot": false,
+"name": "",
+"verb": "使用"
+}
+}
